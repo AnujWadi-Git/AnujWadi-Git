@@ -4,13 +4,13 @@ Software engineer and Forward Deployed Engineer who builds AI-backed products en
 
 ## Experience
 
-**Software Developer Intern, Community Dreams Foundation** (Oct 2026 to present)
+**Software Developer Intern, Community Dreams Foundation** (Oct 2026 to present)\
 Shipping TypeScript and React features for Mello FM, a top-10 Jamaican radio station. Unified event publishing on a Supabase (PostgreSQL) backend so staff post once for both website and app.
 
-**Software Developer, PrimaThink Technologies** (Jan 2023 to Jun 2024)
+**Software Developer, PrimaThink Technologies** (Jan 2023 to Jun 2024)\
 Co-built a blood bank management system with a team of 5 in React, Node.js and PostgreSQL, live at 3 hospitals and replacing paper and Excel workflows. Trained 20+ staff over 6 weeks, installed scanner drivers, supported Windows, Linux and Android machines on site, and forecast blood shortages 7 days ahead from 10K+ donation records.
 
-**Web Developer Intern, PrimaThink Technologies** (Jul 2022 to Dec 2022)
+**Web Developer Intern, PrimaThink Technologies** (Jul 2022 to Dec 2022)\
 Launched the company's first public website, 25 responsive pages that grew to 12,000+ users.
 
 [Portfolio](https://www.anujwadi.com) · [LinkedIn](https://linkedin.com/in/anujwadi) · [awadi@asu.edu](mailto:awadi@asu.edu)
